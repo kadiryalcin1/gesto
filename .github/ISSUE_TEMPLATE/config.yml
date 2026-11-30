@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Kılavuz
+    url: https://github.com/kadiryalcin1/gesto/blob/main/KILAVUZ.md
+    about: Gesto'nun her ekranı ve ayarı.
+  - name: 🛠 Sorun giderme
+    url: https://github.com/kadiryalcin1/gesto/blob/main/SORUN-GIDERME.md
+    about: Sık karşılaşılan sorunlar ve çözümleri.
+  - name: ✉️ GitHub hesabın yok mu?
+    url: https://github.com/kadiryalcin1/gesto/blob/main/GERI-BILDIRIM.md
+    about: Şablonu doldurup Gesto'yu senden aldığın kişiye gönder.

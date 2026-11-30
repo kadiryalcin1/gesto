@@ -1,0 +1,38 @@
+name: "💡 Öneri"
+description: Yeni bir eylem, hareket ya da değişiklik fikri.
+title: "[Öneri] "
+labels: ["öneri"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fikrini paylaştığın için teşekkürler! **Bu öneri herkese açık görünür.**
+  - type: textarea
+    id: ne
+    attributes:
+      label: Ne istiyorsun?
+      placeholder: "Alt kenar boyunca kaydırınca videoyu ileri sarmak istiyorum."
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: Neden işine yarar? Hangi durumda kullanırsın?
+      placeholder: "Film izlerken klavyeye uzanmadan sarmak için."
+    validations:
+      required: true
+  - type: dropdown
+    id: tur
+    attributes:
+      label: Öneri türü
+      options:
+        - Yeni eylem
+        - Yeni hareket türü
+        - Mevcut bir ekranda değişiklik
+        - Diğer
+    validations:
+      required: true
+  - type: textarea
+    id: ekler
+    attributes:
+      label: Ekran görüntüsü ya da örnek (isteğe bağlı)

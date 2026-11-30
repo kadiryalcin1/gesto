@@ -1,0 +1,79 @@
+name: "🐞 Hata bildir"
+description: Bir şey çalışmıyor ya da beklediğin gibi çalışmıyor.
+title: "[Hata] "
+labels: ["hata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bildirdiğin için teşekkürler! Önce [Sorun giderme](https://github.com/kadiryalcin1/gesto/blob/main/SORUN-GIDERME.md) sayfasına göz atmak isteyebilirsin.
+        **Bu bildirim herkese açık görünür;** kişisel bilgi yazma.
+  - type: textarea
+    id: ne-oldu
+    attributes:
+      label: Ne oldu?
+      description: Ne yapıyordun, ne oldu, ne bekliyordun?
+      placeholder: |
+        Safari öndeyken 4 parmakla sola kaydırdım. Pencere sola yaslanmadı, hiçbir şey olmadı.
+        Pencerenin sola yaslanmasını bekliyordum.
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Nasıl tekrar oluşturulur?
+      description: Adım adım yazabilirsen düzeltmek çok kolaylaşır.
+      placeholder: |
+        1. Safari'yi aç
+        2. ...
+  - type: dropdown
+    id: siklik
+    attributes:
+      label: Ne sıklıkla oluyor?
+      options:
+        - Her seferinde
+        - Bazen
+        - Bir kez oldu
+    validations:
+      required: true
+  - type: input
+    id: jest
+    attributes:
+      label: İlgili jest (varsa)
+      placeholder: "4 parmak sola kaydır → Sola yasla"
+  - type: textarea
+    id: calismayan-eylem
+    attributes:
+      label: "⌥⌘T › Dokunuş testi › \"Çalışmayan eylem\" satırı"
+      description: Gesto penceresindeyken ⌥⌘T'ye bas; en alttaki satırda yazanı kopyala ya da ekran görüntüsünü ekle.
+  - type: dropdown
+    id: trackpad
+    attributes:
+      label: Trackpad
+      options:
+        - MacBook trackpad'i
+        - Magic Trackpad
+        - İkisi de
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS sürümü ve Mac modeli
+      description: Apple menüsü › Bu Mac Hakkında
+      placeholder: "macOS 26.1 · MacBook Air M2 (2022)"
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Gesto sürümü
+      description: Gesto menüsü › Gesto Hakkında
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: ekler
+    attributes:
+      label: Ekran görüntüsü ya da video
+      description: Buraya sürükleyip bırakabilirsin.
