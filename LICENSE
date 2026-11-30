@@ -1,0 +1,51 @@
+GESTO KULLANIM LİSANSI
+
+Telif Hakkı © 2026 Kadir Yalçın. Tüm hakları saklıdır.
+
+"Gesto" uygulaması (derlenmiş uygulama, simgeleri, görselleri, videoları ve bu
+depodaki belgeler dahil; bundan sonra "Yazılım") Kadir Yalçın'a aittir ve
+telif hakkı yasalarıyla korunmaktadır. Yazılımın kaynak kodu paylaşılmamaktadır.
+
+1. KULLANIM İZNİ
+   Yazılımı, kişisel ya da ticari olmayan amaçlarla, kendi Mac bilgisayarlarına
+   kurmak ve ücretsiz kullanmak için münhasır olmayan, devredilemeyen ve geri
+   alınabilir bir izin verilmiştir.
+
+2. YASAKLAR
+   Yazılı izin olmadan aşağıdakiler yapılamaz:
+   a) Yazılımı satmak, kiralamak, ücret karşılığı sunmak ya da başka bir yerde
+      (web sitesi, uygulama mağazası, dosya paylaşım hizmeti vb.) yeniden
+      dağıtmak. Arkadaşlarla paylaşmak için bu deponun bağlantısını kullanın.
+   b) Yazılımı değiştirmek, uyarlamak ya da ondan türev bir ürün oluşturmak.
+   c) Yazılımı tersine mühendislikle incelemek, derlenmiş kodunu çözmek
+      (decompile / disassemble) ya da kaynak kodunu elde etmeye çalışmak;
+      yürürlükteki yasanın bu kısıtlamaya rağmen açıkça izin verdiği haller
+      hariç.
+   d) Yazılımdaki telif hakkı bildirimlerini, adı ya da simgeyi kaldırmak veya
+      değiştirmek; Yazılımı başka bir ad altında sunmak.
+
+3. BELGELER VE GÖRSELLER
+   Bu depodaki belgeler, ekran görüntüleri ve videolar yalnızca Yazılımı
+   tanıtmak ve kullanımını anlatmak için paylaşılmıştır. Kaynak gösterilerek
+   bağlantı verilebilir; başka amaçla kopyalanamaz ve yayımlanamaz.
+
+4. GARANTİ YOKTUR
+   Yazılım "olduğu gibi" sunulur. Belirli bir amaca uygunluk, hatasız ya da
+   kesintisiz çalışma dahil hiçbir açık ya da örtük garanti verilmez.
+
+5. SORUMLULUĞUN SINIRLANDIRILMASI
+   Yazılımın kullanımından ya da kullanılamamasından doğan veri kaybı, sistem
+   ayarlarındaki değişiklikler ve diğer doğrudan ya da dolaylı zararlardan,
+   yürürlükteki yasanın izin verdiği en geniş ölçüde, Kadir Yalçın sorumlu
+   tutulamaz. (Gesto macOS ayarlarını yalnızca kullanıcının onayıyla değiştirir
+   ve her değişiklikten önce yedek alır; geri yükleme için KILAVUZ.md'ye bakın.)
+
+6. SONA ERME
+   Bu lisansın koşullarına uyulmazsa kullanım izni kendiliğinden sona erer;
+   bu durumda Yazılım silinmelidir.
+
+7. DİĞER
+   Burada açıkça verilmeyen bütün haklar saklıdır. Yazılımı kurmak ya da
+   kullanmak bu koşulların kabul edildiği anlamına gelir.
+
+İzin talepleri ve sorular için: https://github.com/kadiryalcin1/gesto/issues

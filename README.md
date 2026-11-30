@@ -129,5 +129,5 @@ Bir hata mı buldun, bir fikrin mi var? İki yol var:
 
 <p align="center">
   Gesto ücretsizdir. Kaynak kodu paylaşılmamaktadır.<br>
-  © 2026 Kadir Yalçın · Tüm hakları saklıdır.
+  © 2026 Kadir Yalçın · Tüm hakları saklıdır · <a href="LICENSE">Kullanım lisansı</a>
 </p>
