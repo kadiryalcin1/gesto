@@ -25,9 +25,13 @@
 
 ## Tanıtım videosu
 
-▶︎ **[Tanıtım videosunu izle (42 sn)](gorseller/gesto-tanitim.mp4)**
+<p align="center">
+  <a href="gorseller/gesto-tanitim.mp4?raw=true"><img src="gorseller/video-kapak.jpg" width="720" alt="Gesto tanıtım videosu (1 dk 43 sn)"></a>
+</p>
 
-Video Gesto'nun bütün ekranlarını kısaca gösterir: Kütüphane, hareket türleri, Kaydet, eylemler, Bölgeler, Profiller, Çalışma düzeni, macOS jestleri, Özet ve temalar.
+▶︎ **[Tanıtım videosunu izle (1 dk 43 sn, sesli)](gorseller/gesto-tanitim.mp4?raw=true)**
+
+Video Gesto'yu baştan sona anlatır: tek izin, Kütüphane ve Kaydet, hareket türleri, eylemler, kenar boyunca ses, Bölgeler, Profiller, Çalışma düzeni, iki cihaz, macOS ile uyum, hassasiyet, görünüm, haftalık özet ve gizlilik.
 
 ## Gesto ne yapar?
 
